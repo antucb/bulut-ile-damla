@@ -1,0 +1,9 @@
+body{margin:0;background:#eaf6ff;color:#1f2d3d;font:17px/1.6 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:32px 20px}
+h1{font-size:1.6rem;line-height:1.3}
+h2{font-size:1.15rem;margin-top:2em}
+img{display:block;width:160px;height:160px;border-radius:50%;margin:0 auto}
+.orta{text-align:center}
+a{color:#0b5fa5;overflow-wrap:anywhere}
+.dugme{display:inline-block;padding:12px 24px;border-radius:999px;background:#0b5fa5;color:#fff;text-decoration:none}
+footer{margin-top:3em;font-size:.9rem;text-align:center}
